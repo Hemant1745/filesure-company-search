@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-IN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Search | Filesure.in</title>
+<meta name="description" content="Search a sample directory of Indian companies by name, former name or company number.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+<header><div class="wrap line">
+  <div class="brand">Filesure<span>.in</span></div>
+  <a download href="filesure-all-companies.csv" title="Download all companies, regardless of filters"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download CSV</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<h1>Company search</h1>
+<p>Find a company by its current name, former name or company number.</p>
+<form role="search">
+<svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input aria-label="Company name, former name or company number" type="search" placeholder="Name or company number" autocomplete="off" spellcheck="false">
+<button>Search</button>
+</form>
+<div id="examples">Try <button>Bluepeak</button><button>Everline Foods</button><button>U63241UP2023PTC100000</button></div>
+</div></section>
+<section class="wrap directory" aria-label="Companies">
+<div class="line tools"><div><h2>Company directory</h2><span id="count" role="status">Loading…</span></div>
+<div class="filters">
+<label><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><select id="state" aria-label="State"><option value="">All states</option></select></label>
+<label><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><select id="status" aria-label="Status"><option value="">All statuses</option></select></label>
+<button class="reset" hidden>Reset</button>
+</div></div>
+<div id="list"><noscript>Enable JavaScript to search, or download the complete CSV above.</noscript></div>
+<nav class="line" aria-label="Directory pages" hidden><span></span><div><button id="prev">‹ &nbsp; Previous</button> <button id="next">Next &nbsp; ›</button></div></nav>
+<footer>Source: supplied CSV of fictional companies. For illustration only. This is not an official registry. The CSV includes all companies.</footer>
+</section></main>
+</html>
